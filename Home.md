@@ -1,6 +1,6 @@
 Welcome to the QAP-08onl wiki!  
 
-Результат работы выкладываем в Github https://github.com/eugene-okulik/QAP-08onl Для этого: В первый раз:  
+Результат работы выкладываем в Github https://github.com/eugene-okulik/QAP-08onl    Для этого: В первый раз:  
 Скачиваем себе репозиторий  
 Создаем свой бранч  
 Создаем в репозитории свою папку в директории homework (название папки: "name_secondname")  
