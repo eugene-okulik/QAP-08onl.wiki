@@ -11,7 +11,7 @@
 Проверить заканчивается ли строка подстрокой: “qwe”  
 
 # Задание 3
-Создайте переменную с текстом “Mauris fringilla odio sit amet pretium ultricies. “Pellentesque habitant morbi tristique”. извлеките из нее следующие срезы:  
+Создайте переменную с текстом “Mauris fringilla odio sit amet pretium ultricies. Pellentesque habitant morbi tristique”. извлеките из нее следующие срезы:  
 - первые восемь символов  
 - четыре символа из центра строки  
 - символы с индексами кратными трем  
