@@ -14,6 +14,7 @@ fuzz
 14  
 FuzzBuzz  
 16  
+...  
 
 # Задание 2
 Напишите программу. Есть 2 переменные salary и bonus. Salary - integer, bonus - boolean.  
